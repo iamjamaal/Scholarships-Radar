@@ -15,13 +15,13 @@
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 \"fully funded\" PhD 2027 data science": {
-  "ingested": 436,
-  "passed": 367,
+  "ingested": 441,
+  "passed": 369,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 \"fully funded\" masters scholarship 2027 international students": {
-  "ingested": 1011,
-  "passed": 724,
+  "ingested": 1019,
+  "passed": 731,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 A*STAR Graduate Scholarship Singapore": {
@@ -50,13 +50,13 @@
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 Fulbright Foreign Student Program 2027": {
-  "ingested": 32,
+  "ingested": 33,
   "passed": 9,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 Gates Cambridge Scholarship 2027": {
-  "ingested": 70,
-  "passed": 45,
+  "ingested": 85,
+  "passed": 59,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 Knight-Hennessy Scholars Stanford 2027": {
@@ -70,8 +70,8 @@
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 Mastercard Foundation Scholars Program 2027": {
-  "ingested": 435,
-  "passed": 409,
+  "ingested": 446,
+  "passed": 419,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 PhD application fee waiver computer science 2027": {
@@ -80,12 +80,12 @@
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 PhD position Artificial Intelligence funded 2027": {
-  "ingested": 121,
+  "ingested": 122,
   "passed": 88,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 PhD position computer engineering funded 2027": {
-  "ingested": 154,
+  "ingested": 155,
   "passed": 128,
   "tracked": 0
  },
@@ -95,12 +95,12 @@
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 PhD position computer science funded 2027": {
-  "ingested": 211,
+  "ingested": 212,
   "passed": 171,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 PhD position machine learning stipend 2027": {
-  "ingested": 78,
+  "ingested": 79,
   "passed": 65,
   "tracked": 0
  },
@@ -135,28 +135,28 @@
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 graduate application fee waiver international students 2027": {
-  "ingested": 115,
-  "passed": 89,
+  "ingested": 116,
+  "passed": 90,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 scholarship 2027 AI deadline": {
-  "ingested": 408,
-  "passed": 132,
+  "ingested": 413,
+  "passed": 133,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 scholarship 2027 computer engineering deadline": {
-  "ingested": 216,
+  "ingested": 218,
   "passed": 79,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 scholarship 2027 computer science deadline": {
-  "ingested": 278,
-  "passed": 122,
+  "ingested": 281,
+  "passed": 123,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 scholarship 2027 machine learning deadline": {
-  "ingested": 96,
-  "passed": 39,
+  "ingested": 98,
+  "passed": 40,
   "tracked": 0
  }
 }
