@@ -15,13 +15,13 @@
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 \"fully funded\" PhD 2027 data science": {
-  "ingested": 613,
-  "passed": 505,
+  "ingested": 615,
+  "passed": 507,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 \"fully funded\" masters scholarship 2027 international students": {
-  "ingested": 1235,
-  "passed": 858,
+  "ingested": 1242,
+  "passed": 861,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 A*STAR Graduate Scholarship Singapore": {
@@ -30,7 +30,7 @@
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 Australia Awards Scholarship 2027": {
-  "ingested": 224,
+  "ingested": 230,
   "passed": 41,
   "tracked": 0
  },
@@ -80,8 +80,8 @@
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 PhD position Artificial Intelligence funded 2027": {
-  "ingested": 168,
-  "passed": 115,
+  "ingested": 169,
+  "passed": 116,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 PhD position computer engineering funded 2027": {
@@ -90,18 +90,18 @@
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 PhD position computer networking funded 2027": {
-  "ingested": 32,
-  "passed": 27,
+  "ingested": 33,
+  "passed": 28,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 PhD position computer science funded 2027": {
-  "ingested": 269,
-  "passed": 208,
+  "ingested": 271,
+  "passed": 210,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 PhD position machine learning stipend 2027": {
-  "ingested": 102,
-  "passed": 78,
+  "ingested": 104,
+  "passed": 80,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 Rhodes Scholarship Sub-Saharan Africa 2027": {
@@ -140,23 +140,23 @@
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 scholarship 2027 AI deadline": {
-  "ingested": 621,
-  "passed": 174,
+  "ingested": 626,
+  "passed": 175,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 scholarship 2027 computer engineering deadline": {
-  "ingested": 307,
-  "passed": 101,
+  "ingested": 313,
+  "passed": 102,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 scholarship 2027 computer science deadline": {
-  "ingested": 400,
-  "passed": 156,
+  "ingested": 406,
+  "passed": 159,
   "tracked": 0
  },
  "rss \u00b7 Google Alert \u2014 scholarship 2027 machine learning deadline": {
-  "ingested": 130,
-  "passed": 49,
+  "ingested": 133,
+  "passed": 51,
   "tracked": 0
  }
 }
